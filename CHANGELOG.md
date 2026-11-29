@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.16.9](https://github.com/fclairamb/ftpserver/compare/v0.16.8...v0.16.9) (2026-11-29)
+
+
+### Bug Fixes
+
+* **ci:** run the CI workflows with a read-only token ([#1916](https://github.com/fclairamb/ftpserver/issues/1916)) ([37a2dd0](https://github.com/fclairamb/ftpserver/commit/37a2dd0814da9b2ae586cdbd84234688f20fbace))
+* **deps:** move the Keycloak client to gocloak v15 ([#1912](https://github.com/fclairamb/ftpserver/issues/1912), [#1914](https://github.com/fclairamb/ftpserver/issues/1914), [#1915](https://github.com/fclairamb/ftpserver/issues/1915)) and the Telegram notifier to telebot v4 ([#1905](https://github.com/fclairamb/ftpserver/issues/1905), [#1906](https://github.com/fclairamb/ftpserver/issues/1906))
+* **deps:** update ftpserverlib to v0.33.3 ([#1907](https://github.com/fclairamb/ftpserver/issues/1907)), the AWS SDK ([#1899](https://github.com/fclairamb/ftpserver/issues/1899), [#1904](https://github.com/fclairamb/ftpserver/issues/1904), [#1908](https://github.com/fclairamb/ftpserver/issues/1908), [#1922](https://github.com/fclairamb/ftpserver/issues/1922), [#1924](https://github.com/fclairamb/ftpserver/issues/1924)), cloud.google.com/go/storage to v1.71.1 ([#1923](https://github.com/fclairamb/ftpserver/issues/1923)), google.golang.org/api ([#1902](https://github.com/fclairamb/ftpserver/issues/1902)), afero-gdrive to 7e69ace ([#1898](https://github.com/fclairamb/ftpserver/issues/1898), [#1903](https://github.com/fclairamb/ftpserver/issues/1903), [#1913](https://github.com/fclairamb/ftpserver/issues/1913), [#1918](https://github.com/fclairamb/ftpserver/issues/1918), [#1919](https://github.com/fclairamb/ftpserver/issues/1919)), pkg/sftp to v1.13.13 ([#1921](https://github.com/fclairamb/ftpserver/issues/1921)), sjson to v1.2.11 ([#1901](https://github.com/fclairamb/ftpserver/issues/1901), [#1909](https://github.com/fclairamb/ftpserver/issues/1909)) and go.yaml.in/yaml/v3 to v3.0.6 ([#1925](https://github.com/fclairamb/ftpserver/issues/1925))
+
 ## [0.16.8](https://github.com/fclairamb/ftpserver/compare/v0.16.7...v0.16.8) (2026-11-17)
 
 
