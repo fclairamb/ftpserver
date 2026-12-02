@@ -514,6 +514,8 @@ github.com/spf13/afero v1.5.1/go.mod h1:Ai8FlHk4v/PARR026UzYexafAt9roJ7LcLMAmO6Z
 github.com/spf13/afero v1.8.2/go.mod h1:CtAatgMJh6bJEIs48Ay/FOnkljP3WeGUG0MC1RfAqwo=
 github.com/spf13/afero v1.15.0 h1:b/YBCLWAJdFWJTN9cLhiXXcD7mzKn9Dm86dNnfyQw1I=
 github.com/spf13/afero v1.15.0/go.mod h1:NC2ByUVxtQs4b3sIUphxK0NioZnmxgyCrfzeuq8lxMg=
+github.com/spf13/afero v1.16.1 h1:3J6xR0LbGJ/XS0gcwrRzUK5vLGQFbt6PmO/VeWtx3jQ=
+github.com/spf13/afero v1.16.1/go.mod h1:0S9JUKNk8IUgcjRxCWaBZ//MdQXBtIrpRlWFRhSM0/o=
 github.com/spf13/afero/gcsfs v1.15.0 h1:7HsCoQKNgUqm1nZ55BmwgH0Gq41JMgRPkTFcIReaH3Y=
 github.com/spf13/afero/gcsfs v1.15.0/go.mod h1:RUYcDAifINDO63xelNLoWEP+Qsaf/X8L1pW206FEfFI=
 github.com/spf13/afero/sftpfs v1.15.0 h1:IKTINBf8mhsQ28u4s4TZbv7Wo6AthR9T9koiDE1+/hU=
