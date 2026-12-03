@@ -6,7 +6,7 @@ import (
 	"slices"
 	"testing"
 
-	"go.yaml.in/yaml/v3"
+	"go.yaml.in/yaml/v4"
 )
 
 // workflowFile is the part of a GitHub Actions workflow that matters for the token permissions.
