@@ -25,7 +25,7 @@ require (
 	github.com/stretchr/testify v1.12.1
 	github.com/tidwall/sjson v1.2.12
 	go.yaml.in/yaml/v4 v4.0.0
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.60.0
 	golang.org/x/oauth2 v0.38.0
 	google.golang.org/api v0.317.0
 	gopkg.in/telebot.v4 v4.0.1
