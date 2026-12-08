@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.16.10](https://github.com/fclairamb/ftpserver/compare/v0.16.9...v0.16.10) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update ftpserverlib to v0.34.0 ([#1929](https://github.com/fclairamb/ftpserver/issues/1929)) ([5694fc2](https://github.com/fclairamb/ftpserver/commit/5694fc2e40acbd4959c4007c904a7062f47dda4f))
+* **deps:** move the YAML parser to go.yaml.in/yaml/v4 ([#1926](https://github.com/fclairamb/ftpserver/issues/1926), [#1936](https://github.com/fclairamb/ftpserver/issues/1936)) ([17c5f50](https://github.com/fclairamb/ftpserver/commit/17c5f50cbce4e384257a484634642f2aba52e24e), [f452882](https://github.com/fclairamb/ftpserver/commit/f452882ed13f16df59b97754abf96c7034d1ca15))
+* **deps:** update the AWS SDK ([#1927](https://github.com/fclairamb/ftpserver/issues/1927), [#1931](https://github.com/fclairamb/ftpserver/issues/1931), [#1932](https://github.com/fclairamb/ftpserver/issues/1932), [#1933](https://github.com/fclairamb/ftpserver/issues/1933), [#1940](https://github.com/fclairamb/ftpserver/issues/1940)), golang.org/x/crypto to v0.60.0 ([#1939](https://github.com/fclairamb/ftpserver/issues/1939)), afero to v1.16.1 ([#1934](https://github.com/fclairamb/ftpserver/issues/1934)), sjson to v1.2.12 ([#1938](https://github.com/fclairamb/ftpserver/issues/1938)), telebot to v4.0.1 ([#1930](https://github.com/fclairamb/ftpserver/issues/1930)) and go.yaml.in/yaml/v3 to v3.0.6 ([#1935](https://github.com/fclairamb/ftpserver/issues/1935))
+
 ## [0.16.9](https://github.com/fclairamb/ftpserver/compare/v0.16.8...v0.16.9) (2026-11-29)
 
 
