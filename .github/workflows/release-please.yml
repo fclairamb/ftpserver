@@ -31,7 +31,7 @@ jobs:
       # CI_PAT makes the release PR run the CI like any other PR: with the default
       # GITHUB_TOKEN it gets no checks, so the required ones never pass and the
       # `automerge` label can't merge it.
-      - uses: googleapis/release-please-action@668c1de704f17c706ec89857d41bc761a4835d9a # v5.0.2
+      - uses: googleapis/release-please-action@551209b7dd10cb61b2fbcdce28aa097d1e689759 # v5.0.3
         id: release
         with:
           token: ${{ secrets.CI_PAT || secrets.GITHUB_TOKEN }}
