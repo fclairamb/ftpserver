@@ -55,3 +55,6 @@ In `server/` (internal test, reusing `fakeClientContext` from `server/fscache_in
 - Log the user name on failure? People sometimes type their password in the user field, which would then reach the
   logs. **Recommended: yes**, like sshd and vsftpd: the user name is what a lockout or an alert needs, and the
   password field itself is never logged.
+
+## Resolved open questions
+- Log the user name on failure: yes, like sshd and vsftpd; the password field is never logged. (autopilot: recommended answer)
