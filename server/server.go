@@ -414,6 +414,18 @@ func (s *Server) getAccessFromWebhook(user, pass string) (*confpar.Access, error
 	return access, nil
 }
 
+// logAuthFailure logs a refused login with a fixed message, so that a log-driven blocker (fail2ban, a SIEM alert)
+// can match it. The password is never logged: none of the errors of the authentication paths contain it.
+func (s *Server) logAuthFailure(cc serverlib.ClientContext, user string, err error) {
+	s.logger.Warn(
+		"Authentication failed",
+		"clientId", cc.ID(),
+		"remoteAddr", cc.RemoteAddr().String(),
+		"userName", user,
+		"err", err,
+	)
+}
+
 // AuthUser authenticates the user and selects an handling driver
 func (s *Server) AuthUser(cc serverlib.ClientContext, user, pass string) (serverlib.ClientDriver, error) {
 	var (
@@ -429,12 +441,17 @@ func (s *Server) AuthUser(cc serverlib.ClientContext, user, pass string) (server
 		access, errAccess = s.getAccessFromWebhook(user, pass)
 	}
 	if errAccess != nil {
+		s.logAuthFailure(cc, user, errAccess)
+
 		return nil, errAccess
 	}
 
 	accFs, release, errFs := s.loadFs(user, access)
 
 	if errFs != nil {
+		// Some backends (keycloak) check the credentials when loading the file system
+		s.logAuthFailure(cc, user, errFs)
+
 		return nil, errFs
 	}
 
@@ -456,10 +473,19 @@ func (s *Server) AuthUser(cc serverlib.ClientContext, user, pass string) (server
 
 		if err != nil {
 			release()
+			s.logAuthFailure(cc, user, err)
 
 			return nil, err
 		}
 	}
+
+	s.logger.Info(
+		"User logged in",
+		"clientId", cc.ID(),
+		"remoteAddr", cc.RemoteAddr().String(),
+		"userName", user,
+		"fs", access.Fs,
+	)
 
 	s.setSession(cc.ID(), release)
 
