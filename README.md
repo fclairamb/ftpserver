@@ -205,8 +205,8 @@ More samples are available in [config/samples](config/samples).
 
 Every login is logged, whatever the `logging.*` settings: a refused one as `Authentication failed` (level `WARN`),
 an accepted one as `User logged in` (level `INFO`, with the `fs`), both with the `clientId`, `remoteAddr` and
-`userName` fields (and `err` for a failure). The password is never logged. To block brute force with fail2ban, match
-`Authentication failed` and take the IP of `remoteAddr`, e.g.
+`userName` fields (and `err` for a failure). The password is never logged. To block brute force with fail2ban, point
+it at the `logging.file` (written as `key=value` pairs), match `Authentication failed` and take the IP of `remoteAddr`, e.g.
 `failregex = msg="Authentication failed" .*remoteAddr=<HOST>:\d+`.
 
 ### Accesses
