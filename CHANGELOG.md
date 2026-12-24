@@ -1,5 +1,30 @@
 # Changelog
 
+## [0.17.0](https://github.com/fclairamb/ftpserver/compare/v0.16.10...v0.17.0) (2026-12-24)
+
+
+### Features
+
+* **server:** log failed and successful FTP logins ([#1966](https://github.com/fclairamb/ftpserver/issues/1966)) ([4d07cca](https://github.com/fclairamb/ftpserver/commit/4d07cca2fa76476e3fdb0841d4de7cfc3d5d442b))
+
+
+### Bug Fixes
+
+* **deps:** update aws-sdk-go-v2 monorepo ([#1943](https://github.com/fclairamb/ftpserver/issues/1943)) ([70b7bbc](https://github.com/fclairamb/ftpserver/commit/70b7bbc9aa11d707cb8f2e543b0f84005645fd59))
+* **deps:** update aws-sdk-go-v2 monorepo ([#1948](https://github.com/fclairamb/ftpserver/issues/1948)) ([f4b1229](https://github.com/fclairamb/ftpserver/commit/f4b12299397a558b8d2749bf078052b3569495ba))
+* **deps:** update aws-sdk-go-v2 monorepo ([#1951](https://github.com/fclairamb/ftpserver/issues/1951)) ([8335fd3](https://github.com/fclairamb/ftpserver/commit/8335fd33ee7dd5f5de586ccc2d9d838fbfa2a47f))
+* **deps:** update aws-sdk-go-v2 monorepo ([#1956](https://github.com/fclairamb/ftpserver/issues/1956)) ([3f304e2](https://github.com/fclairamb/ftpserver/commit/3f304e2344c5cd22f9d4ca61b68efadf6ad3a1f7))
+* **deps:** update aws-sdk-go-v2 monorepo ([#1958](https://github.com/fclairamb/ftpserver/issues/1958)) ([b843474](https://github.com/fclairamb/ftpserver/commit/b843474e48b2fc52e39b5e5578e65901a88a85db))
+* **deps:** update aws-sdk-go-v2 monorepo ([#1962](https://github.com/fclairamb/ftpserver/issues/1962)) ([36aec8c](https://github.com/fclairamb/ftpserver/commit/36aec8c71b3c1a3fbf16f37e38e713c101cebc7a))
+* **deps:** update aws-sdk-go-v2 monorepo ([#1967](https://github.com/fclairamb/ftpserver/issues/1967)) ([8e1f7e6](https://github.com/fclairamb/ftpserver/commit/8e1f7e6882331f80bbc13f428987bb3e61a0c7e4))
+* **deps:** update module cloud.google.com/go/storage to v1.72.0 ([#1961](https://github.com/fclairamb/ftpserver/issues/1961)) ([17b225b](https://github.com/fclairamb/ftpserver/commit/17b225b062af8fa2fd0033d65bc8cb2bd3691950))
+* **deps:** update module github.com/fclairamb/ftpserverlib to v0.35.0 ([#1952](https://github.com/fclairamb/ftpserver/issues/1952)) ([1aa5d74](https://github.com/fclairamb/ftpserver/commit/1aa5d7451e9d94d477254c562972b23217dbe2eb))
+* **deps:** update module github.com/fclairamb/ftpserverlib to v0.35.1 ([#1968](https://github.com/fclairamb/ftpserver/issues/1968)) ([0f97d65](https://github.com/fclairamb/ftpserver/commit/0f97d65242b5ab0d899cfff7efecee5526946428))
+* **deps:** update module golang.org/x/crypto to v0.61.0 ([#1950](https://github.com/fclairamb/ftpserver/issues/1950)) ([470e55e](https://github.com/fclairamb/ftpserver/commit/470e55e6d72bef63eec86797ab8da71bbe80f3d8))
+* **deps:** update module golang.org/x/crypto to v0.62.0 ([#1959](https://github.com/fclairamb/ftpserver/issues/1959)) ([6ee1fa7](https://github.com/fclairamb/ftpserver/commit/6ee1fa7b2077cc06a18cc462ff7072abdb038b96))
+* **deps:** update module google.golang.org/api to v0.318.0 ([#1953](https://github.com/fclairamb/ftpserver/issues/1953)) ([6aa1a13](https://github.com/fclairamb/ftpserver/commit/6aa1a1347c12eeb3dd4b79cdfdff5fb4072528f8))
+* **deps:** update module google.golang.org/api to v0.319.0 ([#1957](https://github.com/fclairamb/ftpserver/issues/1957)) ([e58e8de](https://github.com/fclairamb/ftpserver/commit/e58e8de42059ce8fecc8f1daa9dca9952bd5f1f1))
+
 ## [0.16.10](https://github.com/fclairamb/ftpserver/compare/v0.16.9...v0.16.10) (2026-12-08)
 
 
