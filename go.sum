@@ -417,6 +417,8 @@ github.com/fclairamb/afero-gdrive v0.5.1-0.20261227205626-da4f33bf9cd4 h1:LOx3Nj
 github.com/fclairamb/afero-gdrive v0.5.1-0.20261227205626-da4f33bf9cd4/go.mod h1:CiWv0nBqDm0vkLcsErVOxUSZ7WhJXcvPOFazvIWSnXE=
 github.com/fclairamb/afero-gdrive v0.5.1-0.20261228020351-151b568c2c3e h1:Wd6r38ocQWGvu4gLFtGRUV7RWHsSjwiRfMi18RwXtjw=
 github.com/fclairamb/afero-gdrive v0.5.1-0.20261228020351-151b568c2c3e/go.mod h1:CiWv0nBqDm0vkLcsErVOxUSZ7WhJXcvPOFazvIWSnXE=
+github.com/fclairamb/afero-gdrive v0.5.1-0.20261228090136-2039dd2ebf93 h1:tT8J+3I82hBDb0S4KZJbIyF0fFqEvKQqPHOST8NM3ek=
+github.com/fclairamb/afero-gdrive v0.5.1-0.20261228090136-2039dd2ebf93/go.mod h1:CiWv0nBqDm0vkLcsErVOxUSZ7WhJXcvPOFazvIWSnXE=
 github.com/fclairamb/afero-s3 v0.5.1 h1:r6/VWc/6RS1t/wLGl7+OtsT6QV6ntDpf2fme/sk6buA=
 github.com/fclairamb/afero-s3 v0.5.1/go.mod h1:b6nnYmxBAgak50OaJ9nKEqOVvr7l3qfhHJrAoI7cVKE=
 github.com/fclairamb/afero-snd v0.3.0 h1:LIE1FjJdNc4R3EIzZG0BjMam7EdXmOZsPKohb5MXlt4=
