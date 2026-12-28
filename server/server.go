@@ -416,6 +416,8 @@ func (s *Server) getAccessFromWebhook(user, pass string) (*confpar.Access, error
 
 // logAuthFailure logs a refused login with a fixed message, so that a log-driven blocker (fail2ban, a SIEM alert)
 // can match it. The password is never logged: none of the errors of the authentication paths contain it.
+// The fail2ban regex of the README depends on the order of the fields: the ones controlled by the client (userName,
+// err) must stay after remoteAddr, otherwise a client could forge the address to ban.
 func (s *Server) logAuthFailure(cc serverlib.ClientContext, user string, err error) {
 	s.logger.Warn(
 		"Authentication failed",
