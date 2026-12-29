@@ -21,7 +21,7 @@ jobs:
           go-version: 1.27.5
 
       - name: Linting
-        uses: golangci/golangci-lint-action@7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6 # v10
+        uses: golangci/golangci-lint-action@cc093231b8ee9ab1ca0dcfd8cd421bed99bc4d2d # v10
         with:
           version: v2.16.0
 
