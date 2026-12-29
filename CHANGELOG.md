@@ -5,32 +5,13 @@
 
 ### Features
 
-* **server:** log failed and successful FTP logins ([#1966](https://github.com/fclairamb/ftpserver/issues/1966)) ([4d07cca](https://github.com/fclairamb/ftpserver/commit/4d07cca2fa76476e3fdb0841d4de7cfc3d5d442b))
+* **server:** failed and successful FTP logins are now logged, with the client address and user name (never the password): `Authentication failed` as a warning, `User logged in` as info. The README gives a fail2ban `failregex` that a forged user name can't mislead ([#1966](https://github.com/fclairamb/ftpserver/issues/1966), [#1973](https://github.com/fclairamb/ftpserver/issues/1973)) ([4d07cca](https://github.com/fclairamb/ftpserver/commit/4d07cca2fa76476e3fdb0841d4de7cfc3d5d442b), [8f73c31](https://github.com/fclairamb/ftpserver/commit/8f73c312ad7dfc1ccb3445d79b601b131b1bd519))
 
 
 ### Bug Fixes
 
-* **deps:** update aws-sdk-go-v2 monorepo ([#1943](https://github.com/fclairamb/ftpserver/issues/1943)) ([70b7bbc](https://github.com/fclairamb/ftpserver/commit/70b7bbc9aa11d707cb8f2e543b0f84005645fd59))
-* **deps:** update aws-sdk-go-v2 monorepo ([#1948](https://github.com/fclairamb/ftpserver/issues/1948)) ([f4b1229](https://github.com/fclairamb/ftpserver/commit/f4b12299397a558b8d2749bf078052b3569495ba))
-* **deps:** update aws-sdk-go-v2 monorepo ([#1951](https://github.com/fclairamb/ftpserver/issues/1951)) ([8335fd3](https://github.com/fclairamb/ftpserver/commit/8335fd33ee7dd5f5de586ccc2d9d838fbfa2a47f))
-* **deps:** update aws-sdk-go-v2 monorepo ([#1956](https://github.com/fclairamb/ftpserver/issues/1956)) ([3f304e2](https://github.com/fclairamb/ftpserver/commit/3f304e2344c5cd22f9d4ca61b68efadf6ad3a1f7))
-* **deps:** update aws-sdk-go-v2 monorepo ([#1958](https://github.com/fclairamb/ftpserver/issues/1958)) ([b843474](https://github.com/fclairamb/ftpserver/commit/b843474e48b2fc52e39b5e5578e65901a88a85db))
-* **deps:** update aws-sdk-go-v2 monorepo ([#1962](https://github.com/fclairamb/ftpserver/issues/1962)) ([36aec8c](https://github.com/fclairamb/ftpserver/commit/36aec8c71b3c1a3fbf16f37e38e713c101cebc7a))
-* **deps:** update aws-sdk-go-v2 monorepo ([#1967](https://github.com/fclairamb/ftpserver/issues/1967)) ([8e1f7e6](https://github.com/fclairamb/ftpserver/commit/8e1f7e6882331f80bbc13f428987bb3e61a0c7e4))
-* **deps:** update aws-sdk-go-v2 monorepo ([#1975](https://github.com/fclairamb/ftpserver/issues/1975)) ([aaab211](https://github.com/fclairamb/ftpserver/commit/aaab2110b7f9057c393ba971ad2d2dcdac835a7a))
-* **deps:** update github.com/fclairamb/afero-gdrive digest to 151b568 ([#1971](https://github.com/fclairamb/ftpserver/issues/1971)) ([eb67aa1](https://github.com/fclairamb/ftpserver/commit/eb67aa1bdc5e7e035406ae5efa36dee9329dc4f5))
-* **deps:** update github.com/fclairamb/afero-gdrive digest to 2039dd2 ([#1972](https://github.com/fclairamb/ftpserver/issues/1972)) ([f71824e](https://github.com/fclairamb/ftpserver/commit/f71824e6371702d7fa0626ce0cfc8648b82348da))
-* **deps:** update github.com/fclairamb/afero-gdrive digest to 5ab3b9a ([#1974](https://github.com/fclairamb/ftpserver/issues/1974)) ([38f8ec3](https://github.com/fclairamb/ftpserver/commit/38f8ec3bdc1a625747486664d3b5e62a510d8da4))
-* **deps:** update github.com/fclairamb/afero-gdrive digest to da4f33b ([#1969](https://github.com/fclairamb/ftpserver/issues/1969)) ([1729717](https://github.com/fclairamb/ftpserver/commit/17297172bb90a0a5ac6301de9a2e2da06703d29f))
-* **deps:** update github.com/fclairamb/afero-gdrive digest to e019ce8 ([#1976](https://github.com/fclairamb/ftpserver/issues/1976)) ([9281ed5](https://github.com/fclairamb/ftpserver/commit/9281ed58937e8a95fd8c413a6f8a0850d250112f))
-* **deps:** update module cloud.google.com/go/storage to v1.72.0 ([#1961](https://github.com/fclairamb/ftpserver/issues/1961)) ([17b225b](https://github.com/fclairamb/ftpserver/commit/17b225b062af8fa2fd0033d65bc8cb2bd3691950))
-* **deps:** update module github.com/fclairamb/ftpserverlib to v0.35.0 ([#1952](https://github.com/fclairamb/ftpserver/issues/1952)) ([1aa5d74](https://github.com/fclairamb/ftpserver/commit/1aa5d7451e9d94d477254c562972b23217dbe2eb))
-* **deps:** update module github.com/fclairamb/ftpserverlib to v0.35.1 ([#1968](https://github.com/fclairamb/ftpserver/issues/1968)) ([0f97d65](https://github.com/fclairamb/ftpserver/commit/0f97d65242b5ab0d899cfff7efecee5526946428))
-* **deps:** update module golang.org/x/crypto to v0.61.0 ([#1950](https://github.com/fclairamb/ftpserver/issues/1950)) ([470e55e](https://github.com/fclairamb/ftpserver/commit/470e55e6d72bef63eec86797ab8da71bbe80f3d8))
-* **deps:** update module golang.org/x/crypto to v0.62.0 ([#1959](https://github.com/fclairamb/ftpserver/issues/1959)) ([6ee1fa7](https://github.com/fclairamb/ftpserver/commit/6ee1fa7b2077cc06a18cc462ff7072abdb038b96))
-* **deps:** update module google.golang.org/api to v0.318.0 ([#1953](https://github.com/fclairamb/ftpserver/issues/1953)) ([6aa1a13](https://github.com/fclairamb/ftpserver/commit/6aa1a1347c12eeb3dd4b79cdfdff5fb4072528f8))
-* **deps:** update module google.golang.org/api to v0.319.0 ([#1957](https://github.com/fclairamb/ftpserver/issues/1957)) ([e58e8de](https://github.com/fclairamb/ftpserver/commit/e58e8de42059ce8fecc8f1daa9dca9952bd5f1f1))
-* **security:** stop the documented fail2ban regex from trusting the user name ([#1973](https://github.com/fclairamb/ftpserver/issues/1973)) ([8f73c31](https://github.com/fclairamb/ftpserver/commit/8f73c312ad7dfc1ccb3445d79b601b131b1bd519))
+* **deps:** update ftpserverlib to v0.35.1: `..` segments written with backslashes are cleaned from client paths (Windows), a new `USER` command ends the current login, replies on the control connection are serialized, and a failed `PASV`/`EPSV` releases its port before replying ([#1952](https://github.com/fclairamb/ftpserver/issues/1952), [#1968](https://github.com/fclairamb/ftpserver/issues/1968)) ([1aa5d74](https://github.com/fclairamb/ftpserver/commit/1aa5d7451e9d94d477254c562972b23217dbe2eb), [0f97d65](https://github.com/fclairamb/ftpserver/commit/0f97d65242b5ab0d899cfff7efecee5526946428))
+* **deps:** update the AWS SDK ([#1943](https://github.com/fclairamb/ftpserver/issues/1943), [#1948](https://github.com/fclairamb/ftpserver/issues/1948), [#1951](https://github.com/fclairamb/ftpserver/issues/1951), [#1956](https://github.com/fclairamb/ftpserver/issues/1956), [#1958](https://github.com/fclairamb/ftpserver/issues/1958), [#1962](https://github.com/fclairamb/ftpserver/issues/1962), [#1967](https://github.com/fclairamb/ftpserver/issues/1967), [#1975](https://github.com/fclairamb/ftpserver/issues/1975)), afero-gdrive to e019ce8 ([#1969](https://github.com/fclairamb/ftpserver/issues/1969), [#1971](https://github.com/fclairamb/ftpserver/issues/1971), [#1972](https://github.com/fclairamb/ftpserver/issues/1972), [#1974](https://github.com/fclairamb/ftpserver/issues/1974), [#1976](https://github.com/fclairamb/ftpserver/issues/1976)), cloud.google.com/go/storage to v1.72.0 ([#1961](https://github.com/fclairamb/ftpserver/issues/1961)), golang.org/x/crypto to v0.62.0 ([#1950](https://github.com/fclairamb/ftpserver/issues/1950), [#1959](https://github.com/fclairamb/ftpserver/issues/1959)) and google.golang.org/api to v0.319.0 ([#1953](https://github.com/fclairamb/ftpserver/issues/1953), [#1957](https://github.com/fclairamb/ftpserver/issues/1957))
 
 ## [0.16.10](https://github.com/fclairamb/ftpserver/compare/v0.16.9...v0.16.10) (2026-12-08)
 
@@ -63,7 +44,7 @@
 
 ### Bug Fixes
 
-* **gdrive:** the first Google Drive authorization now uses the loopback OAuth flow ([#1885](https://github.com/fclairamb/ftpserver/issues/1885)) ([b30ebd8](https://github.com/fclairamb/ftpserver/commit/b30ebd82386711cba4e4b4d5952e14eb94cbfc0b))
+* **gdrive:** the first Google Drive authorization now uses the loopback OAuth flow, reported by [@martinhoefling](https://github.com/martinhoefling) ([#1885](https://github.com/fclairamb/ftpserver/issues/1885)) ([b30ebd8](https://github.com/fclairamb/ftpserver/commit/b30ebd82386711cba4e4b4d5952e14eb94cbfc0b))
 * **deps:** update ftpserverlib to v0.33.2 ([#1882](https://github.com/fclairamb/ftpserver/issues/1882), [#1888](https://github.com/fclairamb/ftpserver/issues/1888)), afero-s3 to v0.5.1 ([#1887](https://github.com/fclairamb/ftpserver/issues/1887)) and google.golang.org/api to v0.315.0 ([#1884](https://github.com/fclairamb/ftpserver/issues/1884))
 
 ## [0.16.6](https://github.com/fclairamb/ftpserver/compare/v0.16.5...v0.16.6) (2026-11-13)
@@ -90,7 +71,7 @@
 
 ### Bug Fixes
 
-* **passive transfers crashed when no `passive_transfer_port_range` was set** ("value method PortRange.NumberAttempts called using nil *PortRange pointer", seen with WinSCP since 0.15), fixes [#1825](https://github.com/fclairamb/ftpserver/issues/1825) ([#1846](https://github.com/fclairamb/ftpserver/issues/1846)) ([1907786](https://github.com/fclairamb/ftpserver/commit/19077867c4bfaa5a5123e1c380fec74877771f62))
+* **passive transfers crashed when no `passive_transfer_port_range` was set** ("value method PortRange.NumberAttempts called using nil *PortRange pointer", seen with WinSCP since 0.15), fixes [#1825](https://github.com/fclairamb/ftpserver/issues/1825), reported by [@quaggalinux](https://github.com/quaggalinux) ([#1846](https://github.com/fclairamb/ftpserver/issues/1846)) ([1907786](https://github.com/fclairamb/ftpserver/commit/19077867c4bfaa5a5123e1c380fec74877771f62))
 * several bugs found during an overall cleanup ([#1833](https://github.com/fclairamb/ftpserver/issues/1833)) ([f76111a](https://github.com/fclairamb/ftpserver/commit/f76111ae31f3766dd2390903bfa9d926d2d39ec1)):
   * **keycloak:** concurrent logins could share credentials and land in another user's directory; user names escaping `base_path` are rejected; `KEYCLOAK_CLIENT_SECRET` is accepted (the misspelled variable still works)
   * **webhook:** logins always failed without a `timeout` (it now defaults to 30s), and the response size is capped
@@ -111,7 +92,7 @@
 
 ### Bug Fixes
 
-* **ci:** publish release binaries again ([#1760](https://github.com/fclairamb/ftpserver/issues/1760)) ([4fc7783](https://github.com/fclairamb/ftpserver/commit/4fc7783bd70c8cb46389a4178cdb76325301b0a8)), closes [#1738](https://github.com/fclairamb/ftpserver/issues/1738)
+* **ci:** publish release binaries again, reported by [@liujinbao3000](https://github.com/liujinbao3000) ([#1760](https://github.com/fclairamb/ftpserver/issues/1760)) ([4fc7783](https://github.com/fclairamb/ftpserver/commit/4fc7783bd70c8cb46389a4178cdb76325301b0a8)), closes [#1738](https://github.com/fclairamb/ftpserver/issues/1738)
 * **deps:** update aws-sdk-go-v2 monorepo ([#1730](https://github.com/fclairamb/ftpserver/issues/1730)) ([a5264f1](https://github.com/fclairamb/ftpserver/commit/a5264f19584a15243b4496c697322106de976ccb))
 * **deps:** update aws-sdk-go-v2 monorepo ([#1736](https://github.com/fclairamb/ftpserver/issues/1736)) ([43c0547](https://github.com/fclairamb/ftpserver/commit/43c0547d3d6145cef701fd3bc8fb0b9d89db4071))
 * **deps:** update aws-sdk-go-v2 monorepo ([#1741](https://github.com/fclairamb/ftpserver/issues/1741)) ([f688c73](https://github.com/fclairamb/ftpserver/commit/f688c7300e6151f953daad4cf71997753fa0bb82))
