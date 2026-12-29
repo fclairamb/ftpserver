@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.17.0](https://github.com/fclairamb/ftpserver/compare/v0.16.10...v0.17.0) (2026-12-29)
+
+
+### Features
+
+* **server:** failed and successful FTP logins are now logged, with the client address and user name (never the password): `Authentication failed` as a warning, `User logged in` as info. The README gives a fail2ban `failregex` that a forged user name can't mislead ([#1966](https://github.com/fclairamb/ftpserver/issues/1966), [#1973](https://github.com/fclairamb/ftpserver/issues/1973)) ([4d07cca](https://github.com/fclairamb/ftpserver/commit/4d07cca2fa76476e3fdb0841d4de7cfc3d5d442b), [8f73c31](https://github.com/fclairamb/ftpserver/commit/8f73c312ad7dfc1ccb3445d79b601b131b1bd519))
+
+
+### Bug Fixes
+
+* **deps:** update ftpserverlib to v0.35.1: `..` segments written with backslashes are cleaned from client paths (Windows), a new `USER` command ends the current login, replies on the control connection are serialized, and a failed `PASV`/`EPSV` releases its port before replying ([#1952](https://github.com/fclairamb/ftpserver/issues/1952), [#1968](https://github.com/fclairamb/ftpserver/issues/1968)) ([1aa5d74](https://github.com/fclairamb/ftpserver/commit/1aa5d7451e9d94d477254c562972b23217dbe2eb), [0f97d65](https://github.com/fclairamb/ftpserver/commit/0f97d65242b5ab0d899cfff7efecee5526946428))
+* **deps:** update the AWS SDK ([#1943](https://github.com/fclairamb/ftpserver/issues/1943), [#1948](https://github.com/fclairamb/ftpserver/issues/1948), [#1951](https://github.com/fclairamb/ftpserver/issues/1951), [#1956](https://github.com/fclairamb/ftpserver/issues/1956), [#1958](https://github.com/fclairamb/ftpserver/issues/1958), [#1962](https://github.com/fclairamb/ftpserver/issues/1962), [#1967](https://github.com/fclairamb/ftpserver/issues/1967), [#1975](https://github.com/fclairamb/ftpserver/issues/1975)), afero-gdrive to e019ce8 ([#1969](https://github.com/fclairamb/ftpserver/issues/1969), [#1971](https://github.com/fclairamb/ftpserver/issues/1971), [#1972](https://github.com/fclairamb/ftpserver/issues/1972), [#1974](https://github.com/fclairamb/ftpserver/issues/1974), [#1976](https://github.com/fclairamb/ftpserver/issues/1976)), cloud.google.com/go/storage to v1.72.0 ([#1961](https://github.com/fclairamb/ftpserver/issues/1961)), golang.org/x/crypto to v0.62.0 ([#1950](https://github.com/fclairamb/ftpserver/issues/1950), [#1959](https://github.com/fclairamb/ftpserver/issues/1959)) and google.golang.org/api to v0.319.0 ([#1953](https://github.com/fclairamb/ftpserver/issues/1953), [#1957](https://github.com/fclairamb/ftpserver/issues/1957))
+
 ## [0.16.10](https://github.com/fclairamb/ftpserver/compare/v0.16.9...v0.16.10) (2026-12-08)
 
 
@@ -31,7 +44,7 @@
 
 ### Bug Fixes
 
-* **gdrive:** the first Google Drive authorization now uses the loopback OAuth flow ([#1885](https://github.com/fclairamb/ftpserver/issues/1885)) ([b30ebd8](https://github.com/fclairamb/ftpserver/commit/b30ebd82386711cba4e4b4d5952e14eb94cbfc0b))
+* **gdrive:** the first Google Drive authorization now uses the loopback OAuth flow, reported by [@martinhoefling](https://github.com/martinhoefling) ([#1885](https://github.com/fclairamb/ftpserver/issues/1885)) ([b30ebd8](https://github.com/fclairamb/ftpserver/commit/b30ebd82386711cba4e4b4d5952e14eb94cbfc0b))
 * **deps:** update ftpserverlib to v0.33.2 ([#1882](https://github.com/fclairamb/ftpserver/issues/1882), [#1888](https://github.com/fclairamb/ftpserver/issues/1888)), afero-s3 to v0.5.1 ([#1887](https://github.com/fclairamb/ftpserver/issues/1887)) and google.golang.org/api to v0.315.0 ([#1884](https://github.com/fclairamb/ftpserver/issues/1884))
 
 ## [0.16.6](https://github.com/fclairamb/ftpserver/compare/v0.16.5...v0.16.6) (2026-11-13)
@@ -58,7 +71,7 @@
 
 ### Bug Fixes
 
-* **passive transfers crashed when no `passive_transfer_port_range` was set** ("value method PortRange.NumberAttempts called using nil *PortRange pointer", seen with WinSCP since 0.15), fixes [#1825](https://github.com/fclairamb/ftpserver/issues/1825) ([#1846](https://github.com/fclairamb/ftpserver/issues/1846)) ([1907786](https://github.com/fclairamb/ftpserver/commit/19077867c4bfaa5a5123e1c380fec74877771f62))
+* **passive transfers crashed when no `passive_transfer_port_range` was set** ("value method PortRange.NumberAttempts called using nil *PortRange pointer", seen with WinSCP since 0.15), fixes [#1825](https://github.com/fclairamb/ftpserver/issues/1825), reported by [@quaggalinux](https://github.com/quaggalinux) ([#1846](https://github.com/fclairamb/ftpserver/issues/1846)) ([1907786](https://github.com/fclairamb/ftpserver/commit/19077867c4bfaa5a5123e1c380fec74877771f62))
 * several bugs found during an overall cleanup ([#1833](https://github.com/fclairamb/ftpserver/issues/1833)) ([f76111a](https://github.com/fclairamb/ftpserver/commit/f76111ae31f3766dd2390903bfa9d926d2d39ec1)):
   * **keycloak:** concurrent logins could share credentials and land in another user's directory; user names escaping `base_path` are rejected; `KEYCLOAK_CLIENT_SECRET` is accepted (the misspelled variable still works)
   * **webhook:** logins always failed without a `timeout` (it now defaults to 30s), and the response size is capped
@@ -79,7 +92,7 @@
 
 ### Bug Fixes
 
-* **ci:** publish release binaries again ([#1760](https://github.com/fclairamb/ftpserver/issues/1760)) ([4fc7783](https://github.com/fclairamb/ftpserver/commit/4fc7783bd70c8cb46389a4178cdb76325301b0a8)), closes [#1738](https://github.com/fclairamb/ftpserver/issues/1738)
+* **ci:** publish release binaries again, reported by [@liujinbao3000](https://github.com/liujinbao3000) ([#1760](https://github.com/fclairamb/ftpserver/issues/1760)) ([4fc7783](https://github.com/fclairamb/ftpserver/commit/4fc7783bd70c8cb46389a4178cdb76325301b0a8)), closes [#1738](https://github.com/fclairamb/ftpserver/issues/1738)
 * **deps:** update aws-sdk-go-v2 monorepo ([#1730](https://github.com/fclairamb/ftpserver/issues/1730)) ([a5264f1](https://github.com/fclairamb/ftpserver/commit/a5264f19584a15243b4496c697322106de976ccb))
 * **deps:** update aws-sdk-go-v2 monorepo ([#1736](https://github.com/fclairamb/ftpserver/issues/1736)) ([43c0547](https://github.com/fclairamb/ftpserver/commit/43c0547d3d6145cef701fd3bc8fb0b9d89db4071))
 * **deps:** update aws-sdk-go-v2 monorepo ([#1741](https://github.com/fclairamb/ftpserver/issues/1741)) ([f688c73](https://github.com/fclairamb/ftpserver/commit/f688c7300e6151f953daad4cf71997753fa0bb82))
