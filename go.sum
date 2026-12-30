@@ -95,6 +95,8 @@ github.com/Nerzal/gocloak/v15 v15.1.0 h1:SN0NxG0spVKGY8B4YZrua2qnTq0V4kODPzVStNf
 github.com/Nerzal/gocloak/v15 v15.1.0/go.mod h1:q4NwclOIt8JzgjDcJlPgFWTygO+0N7abKIndhwqFm9k=
 github.com/Nerzal/gocloak/v15 v15.2.0 h1:wihglWS1IjrenkHjRArGl6ETfW66nMFirJWhIna5eJ0=
 github.com/Nerzal/gocloak/v15 v15.2.0/go.mod h1:QaweNqN1YocgnTrn43r6n0NTc/x6Pn5HLK9+2exdWhQ=
+github.com/Nerzal/gocloak/v15 v15.3.0 h1:KePTRr+jtsDQ69BzRaDB2J3/ztb3g6v1aUkEj40tohs=
+github.com/Nerzal/gocloak/v15 v15.3.0/go.mod h1:QaweNqN1YocgnTrn43r6n0NTc/x6Pn5HLK9+2exdWhQ=
 github.com/OneOfOne/xxhash v1.2.2/go.mod h1:HSdplMjZKSmBqAxg5vPj2TmRDmfkzw+cTzAElWljhcU=
 github.com/alecthomas/template v0.0.0-20160405071501-a0175ee3bccc/go.mod h1:LOuyumcjzFXgccqObfd/Ljyb9UuFJ6TxHnclSeseNhc=
 github.com/alecthomas/template v0.0.0-20190718012654-fb15b899a751/go.mod h1:LOuyumcjzFXgccqObfd/Ljyb9UuFJ6TxHnclSeseNhc=

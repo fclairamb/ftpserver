@@ -6,7 +6,7 @@ toolchain go1.27.5
 
 require (
 	cloud.google.com/go/storage v1.72.0
-	github.com/Nerzal/gocloak/v15 v15.2.0
+	github.com/Nerzal/gocloak/v15 v15.3.0
 	github.com/aws/aws-sdk-go-v2 v1.51.4
 	github.com/aws/aws-sdk-go-v2/config v1.34.5
 	github.com/aws/aws-sdk-go-v2/credentials v1.22.5
