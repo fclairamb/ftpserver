@@ -28,7 +28,7 @@ require (
 	golang.org/x/crypto v0.62.0
 	golang.org/x/oauth2 v0.38.0
 	google.golang.org/api v0.319.0
-	gopkg.in/telebot.v4 v4.0.1
+	gopkg.in/telebot.v4 v4.0.2
 )
 
 require (
