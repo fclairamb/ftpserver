@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.17.1](https://github.com/fclairamb/ftpserver/compare/v0.17.0...v0.17.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** update aws-sdk-go-v2 monorepo ([#1980](https://github.com/fclairamb/ftpserver/issues/1980)) ([c9654bd](https://github.com/fclairamb/ftpserver/commit/c9654bd4c9e0c3cc673a9f188415ab0c8518b3c8))
+* **deps:** update aws-sdk-go-v2 monorepo ([#1982](https://github.com/fclairamb/ftpserver/issues/1982)) ([b829714](https://github.com/fclairamb/ftpserver/commit/b829714347fa39cdf674790ad6c6e7067264b010))
+* **deps:** update module github.com/nerzal/gocloak/v15 to v15.2.0 ([#1978](https://github.com/fclairamb/ftpserver/issues/1978)) ([e6c5586](https://github.com/fclairamb/ftpserver/commit/e6c5586c6f36e403b4168f82dc6bccb5f73de49b))
+* **deps:** update module github.com/nerzal/gocloak/v15 to v15.3.0 ([#1981](https://github.com/fclairamb/ftpserver/issues/1981)) ([af6cfc2](https://github.com/fclairamb/ftpserver/commit/af6cfc2bc3c81fe187c8cbb50bc3baaeb5549dee))
+* **deps:** update module github.com/tidwall/sjson to v1.2.14 ([#1984](https://github.com/fclairamb/ftpserver/issues/1984)) ([c8cc0c9](https://github.com/fclairamb/ftpserver/commit/c8cc0c9820baf171ea13133861844bfedad85615))
+* **deps:** update module gopkg.in/telebot.v4 to v4.0.2 ([#1983](https://github.com/fclairamb/ftpserver/issues/1983)) ([31f67dc](https://github.com/fclairamb/ftpserver/commit/31f67dc5b2f5399a4a9273ffd72113e7b5b222b6))
+
 ## [0.17.0](https://github.com/fclairamb/ftpserver/compare/v0.16.10...v0.17.0) (2026-12-29)
 
 
